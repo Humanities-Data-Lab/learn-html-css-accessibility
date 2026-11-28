@@ -1,5 +1,7 @@
 # Learn HTML, CSS & Accessible Web Design
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24617519.svg)](https://doi.org/10.5281/zenodo.24617519)
+
 An interactive, hands-on tutorial that teaches you the fundamentals of web development through building a webpage step by step. Complete in approximately 1.5 hours.
 
 ## 📚 About This Tutorial
