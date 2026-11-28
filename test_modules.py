@@ -206,7 +206,7 @@ class TestLessonModules:
                 
                 # Check for success or move to next
                 try:
-                    next_button = wait.until(
+                    next_button = WebDriverWait(driver, 3).until(
                         EC.element_to_be_clickable((By.XPATH, "//button[contains(text(), 'Next Lesson')]"))
                     )
                     next_button.click()
@@ -269,7 +269,7 @@ class TestLessonModules:
                 
                 # Navigate to next
                 try:
-                    next_button = wait.until(
+                    next_button = WebDriverWait(driver, 3).until(
                         EC.element_to_be_clickable((By.XPATH, "//button[contains(text(), 'Next Lesson')]"))
                     )
                     next_button.click()
@@ -327,7 +327,7 @@ class TestLessonModules:
                 
                 # Navigate to next
                 try:
-                    next_button = wait.until(
+                    next_button = WebDriverWait(driver, 3).until(
                         EC.element_to_be_clickable((By.XPATH, "//button[contains(text(), 'Next Lesson')]"))
                     )
                     next_button.click()
@@ -399,7 +399,7 @@ class TestLessonModules:
                 
                 # Navigate to next
                 try:
-                    next_button = wait.until(
+                    next_button = WebDriverWait(driver, 3).until(
                         EC.element_to_be_clickable((By.XPATH, "//button[contains(text(), 'Next Lesson')]"))
                     )
                     next_button.click()

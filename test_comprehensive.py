@@ -159,7 +159,7 @@ class TestComprehensiveCoverage:
                 
                 # Move to next lesson
                 try:
-                    next_button = wait.until(
+                    next_button = WebDriverWait(driver, 3).until(
                         EC.element_to_be_clickable((By.XPATH, "//button[contains(text(), 'Next Lesson')]"))
                     )
                     next_button.click()
@@ -192,7 +192,7 @@ class TestComprehensiveCoverage:
         # Wait for certificate to appear (up to 10s; certificate shows when all 20 done)
         try:
             certificate = WebDriverWait(driver, 10).until(
-                EC.presence_of_element_located((By.CSS_SELECTOR, ".certificate, #main-content.certificate, [role='main']"))
+                EC.presence_of_element_located((By.CSS_SELECTOR, ".certificate"))
             )
         except TimeoutException:
             pytest.skip("Certificate not reached (complete all 20 lessons to see certificate)")
@@ -468,7 +468,7 @@ class TestComprehensiveCoverage:
                 time.sleep(1.5)
                 
                 try:
-                    next_button = wait.until(
+                    next_button = WebDriverWait(driver, 3).until(
                         EC.element_to_be_clickable((By.XPATH, "//button[contains(text(), 'Next Lesson')]"))
                     )
                     next_button.click()
